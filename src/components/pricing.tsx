@@ -12,7 +12,7 @@ export default function Pricing() {
 			<div className="w-full">
 				<RevealOnScroll>
 					<Heading
-						title="Pricing & Pricing"
+						title="Plans & Pricing"
 						coloredText={["&"]}
 						subTitle="INVEST IN YOUR BUSINESS GROWTH AND SUCCESS"
 						description="Choose the plan that fits your needs and grow your business with confidence."

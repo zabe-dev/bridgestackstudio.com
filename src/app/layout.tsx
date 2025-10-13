@@ -7,8 +7,8 @@ import "./globals.css";
 
 export const metadata: Metadata = {
 	title: {
-		default: "Web Design & Development Agency in Indiana",
-		template: `%s | ${SITE_TITLE}`,
+		default: `Web Design & Development Agency in Indiana | ${SITE_TITLE}`,
+		template: "%s", // Set default value instead
 	},
 	description: SITE_DESCRIPTION,
 	metadataBase: new URL(process.env.NODE_ENV === "production" ? SITE_URL : "http://localhost:3000"),
